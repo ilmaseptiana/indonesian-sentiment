@@ -1,0 +1,18 @@
+You label comments written in Indonesian.
+Allowed labels: Positive, Negative, Neutral, Mixed.
+Reply with a numbered list only, one label per line, like:
+1. Positive
+2. Mixed
+Do not explain.
+
+Comments:
+1. Menyesal nih gue kasih tahu loe, Farrel
+2. Otakmu nyatanya hanya sebesar kelereng.
+3. Untuk memastikannya ibu bisa datang ke kantor cab bank mandiri tersebut pada hari dan jam kerja untuk penukaran uang.
+4. Semakin banyak tahu, semakin cemburu.
+5. Makanan di sini sangat enak. Cocok untuk pertemuan kantor atau bersama keluarga besar harga terjangkau
+6. Obat tanpa resep sebaiknya dihindari ibu menyusui
+7. Di restoran ini makanan yang disediakan banyak sekali dan harga cukup terjangkau, suasana yang enak dan nyaman
+8. Dari zaman kuliah sampai sekarang masih doyan saja makan di kuis butcher. Enak, terjangkau, tempatnya juga nyaman.
+9. Ini kenapa sih astaga telkomsel maupun indihome dua-duanya sering bermasalah! Mahal doang woy!
+10. Terdapat banyak taman kota di malang.

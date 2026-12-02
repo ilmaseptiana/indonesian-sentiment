@@ -1,0 +1,18 @@
+You label comments written in Indonesian.
+Allowed labels: Positive, Negative, Neutral, Mixed.
+Reply with a numbered list only, one label per line, like:
+1. Positive
+2. Mixed
+Do not explain.
+
+Comments:
+1. Menangkan hadiah keren cukup dengan mengikuti foto kontes baik untuk men di alfamart.
+2. Rasa makanan cukup enak. Lokasi cukup strategis dekat eskalator turun dan naik mal. Secara keseluruhan baik mantap.
+3. Susah payah selfie demi si samsung galaxy. Yang penting usaha dan tetap bernyanyi
+4. Pelayanan pt kami sangat memuaskan
+5. Perjalanan malam ini sungguh melelahkan.
+6. Parah banget xl deh sekarang sepertinya, harus ganti provider lain cuma mahal doang kualitas jelek
+7. Bidang lo bukan di dunia politik oon!
+8. Orang sekarang kebanyakan sulit menghargai orang lain
+9. Hai ditha, kami informasikan bahwa pembayaran kamu telah masuk ke akun rekening kami namun pemesanan tidak berhasil.
+10. Makan bakso sambil ngobrol sama teman teman. Tempatnya asik buat makan. Harganya tidak terlalu mahal.

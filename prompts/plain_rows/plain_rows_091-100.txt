@@ -1,0 +1,18 @@
+You label comments written in Indonesian.
+Allowed labels: Positive, Negative, Neutral, Mixed.
+Reply with a numbered list only, one label per line, like:
+1. Positive
+2. Mixed
+Do not explain.
+
+Comments:
+1. Alternatif jasa bersih-bersih di jakarta. Aku udah nyobain. Sejauh ini hasilnya lebih oke dari yang lain
+2. Mahasiswa zaman sekarang terlalu banyak mengeluh tapi kurang berkarya
+3. Kak adit aku pesan indominya satu
+4. Barangnya lumayan, cuma yang saya heran xiaomi redmi note 2 ini tombol onnya memang agak rusak? Terus baterai memang cepat low bat juragan?
+5. Sulit sekali mengerti orang yang merasa selalu benar
+6. Makan bersama dengan para sistah beberapa waktu yang lalu, tempat nyaman, enak buat nongkrong, pelayanan bagus. Dah beberapa kali makan di sini.
+7. Karya bakti bca finance posisi relationship officer membuka lowongan untuk penempatan pekanbaru
+8. Saya suka sekali makan di restoran ini, menu masakannya beragam, rasanya enak, harganya tidak terlalu mahal.
+9. Kotor banget dan tidak di hiraukan oleh pelayan restoran. Mengecewakan sekali pelayanannya!
+10. Tempat oleh-olehnya lengkap dan cukup nyaman, mudah dijangkau, harganya terjangkau, serta pelayanannya ramah

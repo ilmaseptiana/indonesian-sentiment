@@ -1,0 +1,18 @@
+You label comments written in Indonesian.
+Allowed labels: Positive, Negative, Neutral, Mixed.
+Reply with a numbered list only, one label per line, like:
+1. Positive
+2. Mixed
+Do not explain.
+
+Comments:
+1. Paling kesal kalau ada orang mengobrol di jalan sambil motoran apalagi kalau jalannya sempit
+2. Jangankan 1 jam, ngeplay stories yang cuma beberapa detik saja loadingnya lama sekali, indosat luar biasa.
+3. Cuma kalau besok mau mencari, dia ada di rak yang dekat cream krim wardah bersebrangan sama rak lotion citra, sister.
+4. Orang indonesia itu butuh pemimpin visioner bukan penghibur,
+5. Pertama coba karena ulasan beberapa orang tapi ternyata rasanya biasa saja. Sepiring 30 ribu. Sulit cari tempat duduk.
+6. Nikmati cicilan 0% hingga 12 bulan untuk pemesanan tiket pesawat air asia dengan kartu kredit bni!
+7. Ratusan rumah di medan terendam banjir
+8. Tempat ini terkenal banget di kalangan mahasiswa. Karena selain enak harganya juga termasuk murah kalau menurut saya. Top deh.
+9. Aku memesan jaket gunung eiger
+10. Di tengah proses hukum, warga tamansari bandung hadapi tekanan penggusuran

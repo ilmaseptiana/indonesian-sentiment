@@ -1,0 +1,18 @@
+You label comments written in Indonesian.
+Allowed labels: Positive, Negative, Neutral, Mixed.
+Reply with a numbered list only, one label per line, like:
+1. Positive
+2. Mixed
+Do not explain.
+
+Comments:
+1. Tempatnya menarik, dengan konsep yang sangat pabrik. Sayangnya hampir seluruh menunya non halal.
+2. Ingin bantu kasih hubungan infonya, tapi kuota internet saya terbatas.
+3. Makan di pinggir jalan, makanannya tidak enak, pelayanan tidak bagus, harga mahal.
+4. Kerja dari pagi sampai pagi lagi itu cuma bakal menyiksa diri sendiri. Jadi tidak usah berlebihan kalau soal kerjaan.
+5. Waktu datang ke sini sedang bukan musim stroberi jadi pada kecil-kecil dan tidak bagus. Jadi cuma ambil seadanya saja. __sad__.
+6. Tidak enak makan di restoran, tidak bisa minta kuah opor ayam dikit seperti di warteg.
+7. Indosat adalah penyebab gue marah tiap hari
+8. Tempat yang nyaman dan alami untuk membawa keluarga relaks suasana pedesaan alami. Mengenalkan anak pda alam
+9. Awal tahun ini bakti budaya djarum foundation bekerjasama dengan dan garin workshop
+10. Senin pagi gue diisi dengan kegiatan wawancara, sebelum jalan ke lokasi gue harus memesan gojek dan suasana masih hujan.

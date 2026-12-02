@@ -1,0 +1,18 @@
+You label comments written in Indonesian.
+Allowed labels: Positive, Negative, Neutral, Mixed.
+Reply with a numbered list only, one label per line, like:
+1. Positive
+2. Mixed
+Do not explain.
+
+Comments:
+1. Dia ketahuan bikin indomie goreng jumbo padahal kan kalau 1 itu tidak kenyang.
+2. Bakpao ini sudah terkenal dari zaman dulu namun sampai sekarang masih banyak digemari karena rasanya yang khas.
+3. Tempatnya ramai sekali, makanan bervariasi. Desain dan lingkungan nyaman. Udara sejuk, banyak tempat bermain anak.
+4. Aku pernah instal traveloka, tapi karena tidak terpakai akhirnya aku uninstal lagi
+5. Aku tidak pernah menyesal mencintaimu.
+6. Bulan ini saldo di rekening saya nol.
+7. Bikin macet jalan saja nih orang
+8. Malas makan oreo, suka bikin gigi hitam
+9. Baru pertama kali saya makan di warung ini. Bukan konsep kafe atau resto tapi tampil dengan warung makan yang menyajikan makanan tradisional.
+10. Teman saya bekerja di gojek

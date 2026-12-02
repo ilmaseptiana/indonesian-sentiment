@@ -1,0 +1,30 @@
+You label comments written in Indonesian.
+Allowed labels: Positive, Negative, Neutral, Mixed.
+Reply with a numbered list only, one label per line, like:
+1. Positive
+2. Mixed
+Do not explain.
+
+Follow these labeling rules:
+- Label the AUTHOR'S OWN opinion, not how good or bad the topic sounds. A bad event, a negative word, or a hardship reported as a plain fact, news, or an excuse, with no opinion added, is Neutral.
+- Positive: the author expresses praise, satisfaction, a recommendation, or sincere goodwill (for example 'semoga ...'), with no complaint. Hedged praise (for example 'cukup enak') is still Positive. Being famous or popular alone is not praise, but fame plus a stated favorable reason is Positive.
+- Negative: the author expresses a complaint, criticism, insult, ridicule, or dissatisfaction, with no praise. Implied criticism counts: 'needs X, not Y' criticizes Y, and a warning against a behavior criticizes that behavior, even without negative words. A named negative emotion (for example 'sedih', 'kesal', 'benci') is Negative, even inside a general saying.
+- Neutral: facts, information, news, announcements, instructions, orders, requests, questions, greetings, customer-service templates, or advertisements with no clear opinion from the author. Promotional words alone do not make a text Positive. Not using something, or a personal limit given as an excuse, is not a complaint.
+- Mixed: the author gives both praise and a complaint of similar weight. 'Sayangnya' introduces a complaint, so clear praise before it makes the comment Mixed. In 'iya sih X, tapi Y', if X is a real, specific praise, label Mixed; if X is only a grudging admission, label the stronger side. If one side clearly dominates otherwise, use that side's label. Do not let the last clause decide automatically.
+- Contrast words ('tapi', 'namun', 'cuma') only matter when the two sides have opposite sentiment. 'Cuma' usually means 'just'.
+- A negation does not flip sentiment automatically. Read what is negated (for example 'tidak mengecewakan' is not a complaint).
+- Ignore opinions the author only reports from others (for example 'kata teman saya bagus'). Use the author's own stance.
+- Do not guess feelings or backstory that are not in the text. Exaggeration or a hypothetical wish alone is not anger or a complaint.
+- Sarcasm is not a label. Give the intended polarity (for example 'Pelayanan luar biasa, sampai menunggu 3 jam!' is Negative).
+
+Comments:
+1. Kesal bukan karena mu. Tetapi persis dikalahkan pssm. Tidak enak hati tidak enak tidur tidak enak makan. Semua gara-gara pssm!
+2. Kalau ada pulsa segudang, akan mengaktifkan wifi buat semua orang biar bisa internetan
+3. Kemarin mereka mendaftar beasiswa djarum
+4. Minumannya saya tidak ada yang suka. Ayam gorengnya biasa saja. Ada saus keju tapi saya tidak suka saus keju di sini. Tidak enak.
+5. Menkeu menyampaikan bahwa lemahnya rupiah lebih berpengaruh pada defisit transaksi berjalan
+6. Tempatnya kurang bersih. Untuk pergi ke sana agak susah karena rawan macet. Jadi berpikir dua kali kalau mau kembali lagi.
+7. Ibu pernah bekerja di grab indonesia
+8. Maling yang sebenarnya sudah di pastikan bernama lulung
+9. Daun memiliki berbagai jenis bentuk.
+10. Driver ini tidak mau pickup barang dari tadi siang. Mohon ditindaklanjuti.

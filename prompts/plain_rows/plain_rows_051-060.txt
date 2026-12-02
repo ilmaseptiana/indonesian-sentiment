@@ -1,0 +1,18 @@
+You label comments written in Indonesian.
+Allowed labels: Positive, Negative, Neutral, Mixed.
+Reply with a numbered list only, one label per line, like:
+1. Positive
+2. Mixed
+Do not explain.
+
+Comments:
+1. Temanku melamar pekerjaan di tokopedia
+2. Bosan dengan dunia ini yang penuh dengan kemunafikan
+3. Mohon perhatiannya admin. Jaringan di cileungsi bogor sangat buruk kualitasnya. Padahal bayarnya mahal.
+4. Pelayanan bus DAMRI sangat baik
+5. Semoga selalu setia menemani rakyat indonesia dari sabang - merauke, dari kota sampai pelosok desa.
+6. Pria tabrak warga dengan mobil di prancis, 2 terluka
+7. Harganya sangat terjangkau dan menu makanannya cukup kekinian. Tempat makannya didekor dengan baik dan unik.
+8. Saya sangat puas dengan spesifikasi laptop asus
+9. Sangat melelahkan malam ini.
+10. Roti Unyil, toko kue yang menyediakan berbagai macam roti / kue dengan ukuran kecil, sangat dikenal di Bogor dan Bandung.

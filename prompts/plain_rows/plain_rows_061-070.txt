@@ -1,0 +1,18 @@
+You label comments written in Indonesian.
+Allowed labels: Positive, Negative, Neutral, Mixed.
+Reply with a numbered list only, one label per line, like:
+1. Positive
+2. Mixed
+Do not explain.
+
+Comments:
+1. Menyesal tadi ke toko itu. Malah beli hal-hal yang tidak akan terpakai. Cuma karena lapar mata jadi beli:
+2. Kuota jadi habis terkuras buat melihat foto-foto yang cuma bikin saya iri, makanan enak-enak yang bikin ngiler
+3. Menu favorit saya adalah sup daging dan minumannya es cingcau hitam. Rasanya enak, sangat rekomendasi.
+4. Mobil yang sehari-hari dipakai jeje adalah merk toyota dan berwarna krem.
+5. Iya sih mi sedap isinya lebih banyak, tapi soal rasa kalah jauh sama yang lain
+6. Duh indosat mengecewakan. Aku mau daftar baru kok malah kena tarif per kb? Pulsa berkurang drastis
+7. Ya, saya sudah hubungi via halo bca. Namun terputus terus dan pulsa saya kepotong banyak kalau telepon berulang-ulang!
+8. Selamat siang, jika ada hal lain yang bapak akan tanyakan dapat mention kami kembali. Terima kasih zan
+9. Untuk apa kau sekolah tinggi-tinggi tapi ngomong macam anjing menggonggong.
+10. Katanya detil aroma chamomile, tapi kok baunya tidak enak begini sih

@@ -1,0 +1,18 @@
+You label comments written in Indonesian.
+Allowed labels: Positive, Negative, Neutral, Mixed.
+Reply with a numbered list only, one label per line, like:
+1. Positive
+2. Mixed
+Do not explain.
+
+Comments:
+1. Kesal bukan karena mu. Tetapi persis dikalahkan pssm. Tidak enak hati tidak enak tidur tidak enak makan. Semua gara-gara pssm!
+2. Kalau ada pulsa segudang, akan mengaktifkan wifi buat semua orang biar bisa internetan
+3. Kemarin mereka mendaftar beasiswa djarum
+4. Minumannya saya tidak ada yang suka. Ayam gorengnya biasa saja. Ada saus keju tapi saya tidak suka saus keju di sini. Tidak enak.
+5. Menkeu menyampaikan bahwa lemahnya rupiah lebih berpengaruh pada defisit transaksi berjalan
+6. Tempatnya kurang bersih. Untuk pergi ke sana agak susah karena rawan macet. Jadi berpikir dua kali kalau mau kembali lagi.
+7. Ibu pernah bekerja di grab indonesia
+8. Maling yang sebenarnya sudah di pastikan bernama lulung
+9. Daun memiliki berbagai jenis bentuk.
+10. Driver ini tidak mau pickup barang dari tadi siang. Mohon ditindaklanjuti.
