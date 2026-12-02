@@ -1,0 +1,8 @@
+pandas
+numpy
+matplotlib
+scikit-learn
+openpyxl
+jupyter
+# optional, only for the PyTorch demo in Layer 3 (CPU version):
+# torch
